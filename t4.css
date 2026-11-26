@@ -1,0 +1,85 @@
+body {
+    background-color: rgb(255, 212, 219);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin:0;
+    line-height:1.6;
+
+
+}
+
+.cards-container {
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    max-width:900px;
+    margin:50px auto;
+}
+
+.contact-card,
+.form-card {
+    background-color:white;
+    padding: 30px;
+    flex:1;
+    min-width:0;
+    border:2px solid rgb(87, 9, 9);
+    border-radius:12px;
+   box-sizing: border-box;
+
+}
+
+h2 {
+    color:rgb(69, 12, 12);
+    margin-top:0;
+    margin-bottom:15px;
+}
+
+label {
+    display: block;
+    margin-top:20px;
+    margin-bottom:8px;
+   
+    
+}
+
+input,textarea {
+    width:100%;
+    box-sizing: border-box;
+    padding:12px;
+    border:1px solid rgb(252, 213, 219);
+    border-radius: 6px;
+    font-size:15px;
+   
+}
+
+textarea {
+    height:120px;
+    
+}
+
+button {
+    background-color:maroon;
+    margin-top:20px;
+
+    color:white;
+    padding:12px 25px;
+    border:solid black;
+    border-radius:6px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background-color:darkred;
+    color:whitesmoke;
+}
+
+button:focus {
+    outline:3px solid rgb(185, 185, 255);
+}
+
+@media screen and (max-width: 600px) {
+    .cards-container {
+        flex-direction: column;
+    }
+}
